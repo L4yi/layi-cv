@@ -36,6 +36,8 @@ export const ProjectDetailsPage: React.FC = () => {
   const nextProject = currentIndex < projectsData.length - 1 ? projectsData[currentIndex + 1] : projectsData[0];
 
   const clientMap: Record<string, string> = {
+    'pulse-savings': 'Pulse Social Fintech',
+    'klave-marketplace': 'KLAVE',
     'mob-eki-ventures': 'MOB Eki Ventures',
     'new-state-portal': 'New State High School',
     'tradeflow-erp': 'Independent Enterprise',
@@ -43,10 +45,15 @@ export const ProjectDetailsPage: React.FC = () => {
     'nova-research': 'Research Initiative',
     'belarjayuk-portal': 'Belarjayuk Client',
     'mine-invest': 'MineInvest Platform',
-    'e-commerce-site': 'Open Source Practice'
+    'e-commerce-site': 'Open Source Practice',
+    'harvestlink': 'HarvestLink',
+    'clinic-booking-api': 'Koya Academy Task',
+    'quickdrop': 'Internal Utility'
   };
 
   const dateMap: Record<string, string> = {
+    'pulse-savings': '2026 — Present',
+    'klave-marketplace': '2026 — Present',
     'mob-eki-ventures': '2026 — Present',
     'new-state-portal': '2024 — Present',
     'tradeflow-erp': '2024',
@@ -54,10 +61,15 @@ export const ProjectDetailsPage: React.FC = () => {
     'nova-research': '2024',
     'belarjayuk-portal': '2023',
     'mine-invest': '2023',
-    'e-commerce-site': '2022'
+    'e-commerce-site': '2022',
+    'harvestlink': '2026',
+    'clinic-booking-api': '2026',
+    'quickdrop': '2026'
   };
 
   const typeMap: Record<string, string> = {
+    'pulse-savings': 'Collaborative Savings & Wallet',
+    'klave-marketplace': 'Beat Marketplace Platform',
     'mob-eki-ventures': 'Commercial E-Commerce',
     'new-state-portal': 'Secondary School Portal',
     'tradeflow-erp': 'Enterprise ERP Suite',
@@ -65,10 +77,15 @@ export const ProjectDetailsPage: React.FC = () => {
     'nova-research': 'Academic Discovery Engine',
     'belarjayuk-portal': 'Authentication Engine',
     'mine-invest': 'Investment Ledger Suite',
-    'e-commerce-site': 'Responsive Web Store'
+    'e-commerce-site': 'Responsive Web Store',
+    'harvestlink': 'Agri-Trade & Logistics Platform',
+    'clinic-booking-api': 'High-Concurrency Booking API',
+    'quickdrop': 'P2P File & Text Bridge'
   };
 
   const statusMap: Record<string, string> = {
+    'pulse-savings': 'Production Live',
+    'klave-marketplace': 'Production Live',
     'mob-eki-ventures': 'Production Live',
     'new-state-portal': 'Production Live',
     'tradeflow-erp': 'Production Live',
@@ -76,7 +93,10 @@ export const ProjectDetailsPage: React.FC = () => {
     'nova-research': 'Active Repository',
     'belarjayuk-portal': 'Verified Prototype',
     'mine-invest': 'Full-Stack System',
-    'e-commerce-site': 'Public Template'
+    'e-commerce-site': 'Public Template',
+    'harvestlink': 'Active Repository',
+    'clinic-booking-api': 'Active Repository',
+    'quickdrop': 'Active Repository'
   };
 
   return (

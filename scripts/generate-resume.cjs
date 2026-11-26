@@ -95,6 +95,10 @@ function generateResume() {
 
   const impactPoints = [
     {
+      boldTitle: 'Pulse — Collaborative Savings & Social Wallet (pulse-layi.vercel.app): ',
+      desc: 'Engineered a full-stack Ajo/Esusu social fintech platform with NGN double-entry wallet ledger, Paystack verification, consensus group withdrawal governance, @username P2P transfers, and real-time Socket.io group chat.'
+    },
+    {
       boldTitle: 'Automated Academic Broadsheet & Grading Engine (New State High School): ',
       desc: 'Engineered an automated grading and broadsheet computation portal replacing legacy paper registers for 1,000+ active students; reduced administrative report generation turnaround by 85% with zero margin of computational error.'
     },
@@ -295,20 +299,20 @@ function generateResume() {
 
   const skillGroups = [
     {
-      category: 'Frontend Architecture: ',
-      items: 'React 18, TypeScript, JavaScript (ES6+), Next.js, HTML5, CSS3, Tailwind CSS, Vite, Responsive UX'
+      category: 'Frontend & Mobile Architecture: ',
+      items: 'React 18 / 19, React Native, Flutter, TypeScript, JavaScript (ES6+), Next.js, Tailwind CSS, Vite, Capacitor'
     },
     {
-      category: 'State & Data Systems: ',
-      items: 'RESTful APIs, Zustand, Redux Toolkit, Context API, Offline Caching, SQLite, IndexedDB, WebSockets'
+      category: 'Backend, State & Data Systems: ',
+      items: 'Node.js, Express.js, PHP, Python (FastAPI), PostgreSQL, MongoDB Atlas, RESTful APIs, Socket.io, SQLite'
     },
     {
       category: 'Product Design & UI/UX: ',
       items: 'Figma Design Systems, Design Tokens, User Journey Mapping, Rapid Prototyping, Wireframing, WCAG 2.1'
     },
     {
-      category: 'Cloud, Mobile & Tooling: ',
-      items: 'Firebase (Auth, Firestore, Hosting, Storage), Capacitor Android Bridge, Git, GitHub, Node.js, Express, Vercel'
+      category: 'Cloud, Security & Tooling: ',
+      items: 'Firebase (Auth, Firestore, Hosting), Vercel CI/CD, Paystack, JWT & Strict RBAC, Git, GitHub'
     }
   ];
 

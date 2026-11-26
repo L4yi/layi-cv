@@ -12,8 +12,7 @@ import {
   Globe, 
   Flame, 
   Terminal,
-  Zap,
-  Box
+  Zap
 } from 'lucide-react';
 
 interface TechItem {
@@ -28,23 +27,26 @@ export const TechStackMarquee: React.FC = () => {
     { name: 'TypeScript', category: 'Language', icon: Layers },
     { name: 'Next.js', category: 'Framework', icon: Globe },
     { name: 'Tailwind CSS', category: 'Styling', icon: Palette },
+    { name: 'Flutter', category: 'Mobile', icon: Smartphone },
+    { name: 'React Native', category: 'Mobile', icon: Smartphone },
     { name: 'Capacitor Android', category: 'Mobile', icon: Smartphone },
     { name: 'JavaScript (ESNext)', category: 'Language', icon: Terminal },
     { name: 'Vite Tooling', category: 'Bundler', icon: Zap },
-    { name: 'HTML5 & Modern CSS', category: 'Standards', icon: Box },
-    { name: 'REST & Axios', category: 'Networking', icon: Globe },
+    { name: 'REST, Axios & Socket.io', category: 'Networking', icon: Globe },
   ];
 
   const lane2: TechItem[] = [
     { name: 'Node.js Engine', category: 'Backend', icon: Server },
     { name: 'Express.js', category: 'Backend', icon: Server },
-    { name: 'Firebase Hosting', category: 'Cloud', icon: Flame },
+    { name: 'PHP', category: 'Backend', icon: Code2 },
+    { name: 'Python & FastAPI', category: 'Backend', icon: Terminal },
+    { name: 'PostgreSQL & Neon', category: 'Database', icon: Database },
+    { name: 'Firebase & Firestore', category: 'Cloud', icon: Flame },
     { name: 'MongoDB Atlas', category: 'Database', icon: Database },
     { name: 'JWT & Strict RBAC', category: 'Security', icon: ShieldCheck },
     { name: 'Git & GitHub', category: 'DevOps', icon: GitBranch },
     { name: 'Figma UI/UX', category: 'Design', icon: Palette },
     { name: 'Vercel Deployment', category: 'Cloud', icon: Cpu },
-    { name: 'Clean Architecture', category: 'Engineering', icon: Code2 },
   ];
 
   // Repeat for continuous seamless looping

@@ -36,6 +36,46 @@ export const profileData: Profile = {
 
 export const projectsData: Project[] = [
   {
+    id: "pulse-savings",
+    title: "Pulse — Collaborative Savings & Wallet",
+    tagline: "Social fintech & multiplayer Ajo/Esusu savings platform with NGN wallet, Paystack & real-time group chat",
+    description: "A full-stack collaborative savings and social fintech web application featuring personal vaults, group savings plans with 6-character invite codes, consensus-based withdrawal governance, instant @username P2P transfers, and real-time Socket.io group chat.",
+    longDescription: "Conceived, remodeled, and engineered as a full-stack monorepo deployed across Vercel Serverless and Nobus Cloud. Features JWT authentication with @username discovery, an NGN (₦) wallet backed by an atomic double-entry transaction ledger, Paystack verification, 1-click bill-split payment requests, live Socket.io group chat with milestone alerts, contributor leaderboards, and smart savings pace insights.",
+    category: "fullstack",
+    tags: ["React 18", "Node.js", "Express.js", "PostgreSQL", "Socket.io", "Paystack", "Tailwind CSS", "Vercel"],
+    featured: true,
+    image: "https://images.unsplash.com/photo-1563013544-824ae1b704d3?q=80&w=1000&auto=format&fit=crop",
+    liveUrl: "https://pulse-layi.vercel.app/",
+    githubUrl: "https://github.com/hafidhdark-cmyk/pulse",
+    metrics: "pulse-layi.vercel.app • Social Fintech & Ajo/Esusu",
+    highlights: [
+      "Personal vaults & multiplayer group savings plans with 6-character invite codes (PLS-XXXX) and consensus withdrawal approvals",
+      "Atomic double-entry NGN (₦) wallet ledger supporting instant top-up, Paystack verification, and @username P2P transfers",
+      "Real-time Socket.io group chat inside savings plans with automated deposit alerts, notifications, and 1-click bill splits",
+      "Built-in group contributor leaderboard and smart savings pace insights backed by PostgreSQL"
+    ]
+  },
+  {
+    id: "klave-marketplace",
+    title: "KLAVE — 100% Human-Made Beat Marketplace",
+    tagline: "Producer-to-artist beat marketplace with sticky audio player, tiered licensing & NERO AI assistant",
+    description: "A redesigned modern beat marketplace connecting music producers and artists directly with real Firebase Auth, Cloud Firestore beat catalogs, Paystack checkout, a persistent sticky audio player, and an integrated AI discovery drawer.",
+    longDescription: "Engineered with React 19, TypeScript, Tailwind CSS v4, Firebase Auth & Firestore, and Vercel serverless API routes. Features genre/mood/BPM discovery, producer studio analytics, tiered MP3/WAV/Trackouts/Exclusive beat licensing, cart drawer checkout via Paystack, and NERO AI guidance.",
+    category: "fullstack",
+    tags: ["React 19", "TypeScript", "Tailwind CSS", "Firebase Auth", "Firestore", "Paystack", "Vercel API"],
+    featured: true,
+    image: "https://images.unsplash.com/photo-1598488035139-bdbb2231ce04?q=80&w=1000&auto=format&fit=crop",
+    liveUrl: "https://l4yi.github.io/klave-redesign/",
+    githubUrl: "https://github.com/L4yi/klave-redesign",
+    metrics: "l4yi.github.io/klave-redesign • Beat Marketplace",
+    highlights: [
+      "Full producer-artist marketplace with Discover, Browse, Producers, Studio, and Profile views",
+      "Persistent sticky waveform audio player, tiered licensing modal, and Paystack-powered cart drawer",
+      "Real Firebase Authentication and Cloud Firestore beat persistence with Vercel serverless API integration",
+      "Integrated NERO AI assistant drawer and verification trust modals for 100% human-made beats"
+    ]
+  },
+  {
     id: "mob-eki-ventures",
     title: "MOB Eki Ventures — Luxury Hardware & Storefront",
     tagline: "Commercial e-commerce platform for official hardware & luxury doors in Mushin, Lagos",
@@ -190,6 +230,63 @@ export const projectsData: Project[] = [
       "Interactive cart drawer state with live item counter",
       "Mobile-first responsive layout tested across multiple screen dimensions"
     ]
+  },
+  {
+    id: "harvestlink",
+    title: "HarvestLink — Agricultural Commodity & Logistics Platform",
+    tagline: "Nigerian agri-trade & transport marketplace connecting farmers, buyers, and fleet transporters",
+    description: "A multi-role agricultural commodity trading and logistics web platform featuring a live Nigerian farm-gate spot index ticker, produce listing wizards, buyer reservation flows, and real-time transporter delivery tracking.",
+    longDescription: "Built with React 19, TypeScript, Vite, and Tailwind CSS. Delivers dedicated operational portals for Farmers (produce lot management and reservations), Buyers (marketplace discovery and order tracking), and Transporters (delivery requests, active hauls, and fleet history).",
+    category: "fullstack",
+    tags: ["React 19", "TypeScript", "Tailwind CSS", "Vite", "Multi-Role UI", "Logistics"],
+    featured: false,
+    image: "https://images.unsplash.com/photo-1500937386664-56d1dfef3854?q=80&w=1000&auto=format&fit=crop",
+    liveUrl: "https://github.com/L4yi/harvestlink",
+    githubUrl: "https://github.com/L4yi/harvestlink",
+    metrics: "3 Role Portals • Farm-Gate Spot Index",
+    highlights: [
+      "Dedicated role-switched operational dashboards for Farmers, Buyers, and Fleet Transporters",
+      "Live Nigerian farm-gate commodity spot price ticker and lot reservation workflows",
+      "Step-by-step produce creation wizard and end-to-end delivery tracking views"
+    ]
+  },
+  {
+    id: "clinic-booking-api",
+    title: "Clinic Booking API & Patient Portal",
+    tagline: "High-concurrency FastAPI appointment engine with idempotency, cursor pagination & rate limiting",
+    description: "A production-grade OpenAPI 3.0.3 clinic appointment booking backend and responsive patient web portal engineered with zero-race database concurrency locks, idempotent booking keys, and sliding-window rate limiting.",
+    longDescription: "Engineered with Python 3.11, FastAPI, PostgreSQL (Neon DB pooling), and SQLite WAL mode fallback. Enforces X-API-Key authentication, database-level partial unique indexes to prevent double-booking race conditions, Idempotency-Key replay protection, opaque base64 cursor pagination, and per-email sliding-window rate limits.",
+    category: "systems",
+    tags: ["Python", "FastAPI", "PostgreSQL", "Neon DB", "SQLite", "REST API", "Pytest"],
+    featured: false,
+    image: "https://images.unsplash.com/photo-1576091160399-112ba8d25d1d?q=80&w=1000&auto=format&fit=crop",
+    liveUrl: "https://github.com/L4yi/clinic-booking-api",
+    githubUrl: "https://github.com/L4yi/clinic-booking-api",
+    metrics: "OpenAPI 3.0.3 • Zero-Race Concurrency",
+    highlights: [
+      "Database-level partial unique index guaranteeing zero double-bookings under concurrent requests",
+      "Idempotency-Key request replay safety, opaque base64 cursor pagination, and X-API-Key auth",
+      "Sliding-window per-email rate limiter with Retry-After headers and Neon PostgreSQL connection pooling"
+    ]
+  },
+  {
+    id: "quickdrop",
+    title: "QuickDrop — Cross-Device P2P File & Text Bridge",
+    tagline: "Lightweight real-time file and text transfer app across local devices via WebSockets",
+    description: "A fast, lightweight cross-device file and snippet sharing application engineered with React, Node.js WebSockets, and Tailwind CSS for instant device-to-device transfers without external cloud friction.",
+    longDescription: "Combines a responsive React + Tailwind CSS client with a Node.js WebSocket server to enable immediate drag-and-drop file sharing and clipboard text drops across desktop and mobile devices.",
+    category: "fullstack",
+    tags: ["React", "Node.js", "WebSockets", "Tailwind CSS", "Real-Time"],
+    featured: false,
+    image: "https://images.unsplash.com/photo-1518770660439-4636190af475?q=80&w=1000&auto=format&fit=crop",
+    liveUrl: "https://github.com/L4yi/quickdrop",
+    githubUrl: "https://github.com/L4yi/quickdrop",
+    metrics: "WebSocket Bridge • Cross-Device Drop",
+    highlights: [
+      "Instant cross-device text and file sharing powered by Node.js WebSockets",
+      "Clean React + Tailwind CSS dropzone interface with one-click startup script",
+      "Zero-friction local session pairing optimized for fast developer workflows"
+    ]
   }
 ];
 
@@ -214,7 +311,10 @@ export const skillsData: SkillCategory[] = [
       { name: "Firebase Hosting & Cloud Functions", level: 92, experience: "2+ yrs" },
       { name: "MongoDB Atlas & Data Schemas", level: 86, experience: "2+ yrs" },
       { name: "JWT Authentication & Strict RBAC", level: 90, experience: "2+ yrs" },
-      { name: "Vercel & CI/CD Pipelines", level: 92, experience: "2+ yrs" }
+      { name: "Vercel & CI/CD Pipelines", level: 92, experience: "2+ yrs" },
+      { name: "PostgreSQL & Relational Schemas", level: 85, experience: "1+ yr" },
+      { name: "PHP", level: 85, experience: "2 yrs" },
+      { name: "Python & FastAPI", level: 80, experience: "1+ yr" }
     ]
   },
   {
@@ -222,6 +322,8 @@ export const skillsData: SkillCategory[] = [
     iconName: "Cpu",
     skills: [
       { name: "Capacitor Mobile Runtime (Android)", level: 88, experience: "2+ yrs" },
+      { name: "Flutter", level: 75, experience: "1 yr" },
+      { name: "React Native", level: 78, experience: "1 yr" },
       { name: "Git, GitHub & Version Control", level: 94, experience: "3+ yrs" },
       { name: "Vite & Modern Build Tooling", level: 94, experience: "2+ yrs" },
       { name: "VS Code & Chrome DevTools", level: 95, experience: "3+ yrs" }

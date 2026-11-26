@@ -14,7 +14,7 @@ export const ProjectSlideshow: React.FC<ProjectSlideshowProps> = ({ projects, on
   const touchStartX = useRef<number | null>(null);
   const touchEndX = useRef<number | null>(null);
 
-  const featured = projects.slice(0, 4);
+  const featured = projects.filter((p) => p.featured);
   const active = featured[currentIndex];
 
   const handlePrev = () => {
