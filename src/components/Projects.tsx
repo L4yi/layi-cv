@@ -89,6 +89,15 @@ export const Projects: React.FC = () => {
                       className="w-full h-full object-cover transition-transform duration-1000 group-hover:scale-110"
                       src={project.image}
                     />
+                    {project.logo && (
+                      <div className="absolute top-2.5 left-2.5 sm:top-3 sm:left-3 bg-white/95 backdrop-blur-md px-2.5 py-1.5 rounded-xl border border-black/10 shadow-sm flex items-center justify-center">
+                        <img
+                          src={project.logo}
+                          alt={`${project.title} logo`}
+                          className="h-5 sm:h-6 w-auto max-w-[96px] object-contain"
+                        />
+                      </div>
+                    )}
                     {isInStock ? (
                       <button
                         onClick={(e) => handleActionClick(e, project)}

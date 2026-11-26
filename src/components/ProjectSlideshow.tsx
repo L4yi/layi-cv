@@ -124,7 +124,16 @@ export const ProjectSlideshow: React.FC<ProjectSlideshowProps> = ({ projects, on
           {/* Slide Details Content */}
           <div className="w-full md:w-2/5 p-4 sm:p-6 md:p-8 flex flex-col justify-between">
             <div>
-              <div className="flex items-center gap-2 mb-2">
+              <div className="flex items-center gap-2.5 mb-2">
+                {active.logo && (
+                  <div className="bg-white/95 px-2 py-1 rounded-lg border border-black/10 shadow-xs shrink-0">
+                    <img
+                      src={active.logo}
+                      alt={`${active.title} logo`}
+                      className="h-5 w-auto max-w-[76px] object-contain"
+                    />
+                  </div>
+                )}
                 <span className="text-[11px] font-mono px-2.5 py-0.5 rounded-full bg-[#EEF4FF] dark:bg-blue-950/60 text-[#3B82F6] dark:text-blue-400 font-medium uppercase">
                   {active.category}
                 </span>

@@ -37,6 +37,7 @@ export const ProjectDetailsPage: React.FC = () => {
 
   const clientMap: Record<string, string> = {
     'pulse-savings': 'Pulse Social Fintech',
+    'darul-hifdh': 'Darul Hifdh Int\'l Institute',
     'klave-marketplace': 'KLAVE',
     'mob-eki-ventures': 'MOB Eki Ventures',
     'new-state-portal': 'New State High School',
@@ -53,6 +54,7 @@ export const ProjectDetailsPage: React.FC = () => {
 
   const dateMap: Record<string, string> = {
     'pulse-savings': '2026 — Present',
+    'darul-hifdh': '2026 — Present',
     'klave-marketplace': '2026 — Present',
     'mob-eki-ventures': '2026 — Present',
     'new-state-portal': '2024 — Present',
@@ -69,6 +71,7 @@ export const ProjectDetailsPage: React.FC = () => {
 
   const typeMap: Record<string, string> = {
     'pulse-savings': 'Collaborative Savings & Wallet',
+    'darul-hifdh': 'Bilingual Islamic Institute Platform',
     'klave-marketplace': 'Beat Marketplace Platform',
     'mob-eki-ventures': 'Commercial E-Commerce',
     'new-state-portal': 'Secondary School Portal',
@@ -85,6 +88,7 @@ export const ProjectDetailsPage: React.FC = () => {
 
   const statusMap: Record<string, string> = {
     'pulse-savings': 'Production Live',
+    'darul-hifdh': 'Production Live',
     'klave-marketplace': 'Production Live',
     'mob-eki-ventures': 'Production Live',
     'new-state-portal': 'Production Live',
@@ -126,9 +130,20 @@ export const ProjectDetailsPage: React.FC = () => {
             <span className="text-xs font-mono text-zinc-400 dark:text-zinc-500">~/spec</span>
           </div>
 
-          <h1 className="text-[26px] sm:text-[34px] md:text-[44px] font-bold tracking-[-.03em] leading-[115%] text-black dark:text-white mb-3">
-            {project.title}
-          </h1>
+          <div className="flex items-center gap-3.5 mb-3">
+            {project.logo && (
+              <div className="bg-white p-2 rounded-xl border border-black/10 shadow-sm shrink-0">
+                <img
+                  src={project.logo}
+                  alt={`${project.title} logo`}
+                  className="h-9 sm:h-11 w-auto max-w-[120px] object-contain"
+                />
+              </div>
+            )}
+            <h1 className="text-[26px] sm:text-[34px] md:text-[44px] font-bold tracking-[-.03em] leading-[115%] text-black dark:text-white">
+              {project.title}
+            </h1>
+          </div>
 
           <p className="text-[15px] sm:text-[16px] md:text-[18px] text-[#5a5a5a] dark:text-zinc-400 leading-relaxed max-w-[750px]">
             {project.tagline || project.description}

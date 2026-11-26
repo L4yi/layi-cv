@@ -38,6 +38,7 @@ export interface Project {
   tags: string[];
   featured: boolean;
   image: string;
+  logo?: string;
   liveUrl?: string;
   githubUrl?: string;
   metrics?: string;

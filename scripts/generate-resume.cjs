@@ -228,8 +228,8 @@ function generateResume() {
       period: '2022 — Present',
       location: 'Remote / Global',
       bullets: [
-        'Engineered TradeFlow ERP (tradeflowreact.vercel.app), a cloud commerce and supply chain management system with real-time inventory charting.',
-        'Built Nova Research AI, an academic literature platform with automated paper summarization and citation synthesis.',
+        'Engineered Darul Hifdh International Institute (darulhifdh.com), a bilingual English & Arabic RTL Next.js 15 platform with dual-video hero, WhatsApp admissions dispatch, and SEO.',
+        'Engineered TradeFlow ERP (tradeflowreact.vercel.app) and KLAVE Beat Marketplace with React, TypeScript, Firebase, and Paystack checkout.',
         'Consulted with startup teams to refine UI architecture, eliminate cumulative layout shifts (CLS), and accelerate MVP launches.'
       ],
       tools: 'React, TypeScript, Figma, Tailwind CSS, Vite, REST APIs, Vercel CI/CD'

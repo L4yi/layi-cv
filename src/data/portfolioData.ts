@@ -44,7 +44,8 @@ export const projectsData: Project[] = [
     category: "fullstack",
     tags: ["React 18", "Node.js", "Express.js", "PostgreSQL", "Socket.io", "Paystack", "Tailwind CSS", "Vercel"],
     featured: true,
-    image: "https://images.unsplash.com/photo-1563013544-824ae1b704d3?q=80&w=1000&auto=format&fit=crop",
+    image: "/images/projects/pulse-hero.jpg",
+    logo: "/images/projects/pulse-logo.png",
     liveUrl: "https://pulse-layi.vercel.app/",
     githubUrl: "https://github.com/hafidhdark-cmyk/pulse",
     metrics: "pulse-layi.vercel.app • Social Fintech & Ajo/Esusu",
@@ -53,6 +54,27 @@ export const projectsData: Project[] = [
       "Atomic double-entry NGN (₦) wallet ledger supporting instant top-up, Paystack verification, and @username P2P transfers",
       "Real-time Socket.io group chat inside savings plans with automated deposit alerts, notifications, and 1-click bill splits",
       "Built-in group contributor leaderboard and smart savings pace insights backed by PostgreSQL"
+    ]
+  },
+  {
+    id: "darul-hifdh",
+    title: "Darul Hifdh International Institute",
+    tagline: "Bilingual (EN / AR RTL) global online Islamic institute platform for Qur'an, Hadith & Scholarly Texts",
+    description: "Production bilingual (English & Arabic RTL) web platform for Darul Hifdh International Institute featuring dual-video hero backgrounds, department exploration, student/teacher admission flows with structured WhatsApp dispatch, and dynamic Next.js 15 optimization.",
+    longDescription: "Built with Next.js 15 (App Router), React 19, TypeScript, and Tailwind CSS v4 for Darul Hifdh International Institute (serving 100+ students across 10+ countries). Includes instant English/Arabic RTL language switching with custom Uthmanic Naskh typography, dedicated /apply/student and /apply/teacher application pipelines, animated pillars, responsive student testimonials carousel, and full production SEO (sitemap, robots, JSON-LD).",
+    category: "fullstack",
+    tags: ["Next.js 15", "React 19", "TypeScript", "Tailwind CSS v4", "Bilingual EN/AR RTL", "WhatsApp Dispatch", "SEO"],
+    featured: true,
+    image: "/images/projects/darulfid-hero.jpg",
+    logo: "/images/projects/darulfid-logo.png",
+    liveUrl: "https://darulhifdh.com/",
+    githubUrl: "https://github.com/hafidhdark-cmyk/darul-hifdh-website",
+    metrics: "darulhifdh.com • Bilingual EN/AR Platform",
+    highlights: [
+      "Instant English & Arabic RTL (dir='rtl') localization with Uthmanic Naskh, Cormorant Garamond, and Montserrat typography",
+      "Dedicated student (/apply/student) and teacher (/apply/teacher) admission portals with automated WhatsApp message dispatch",
+      "Interchanging dual hero video presentation, scroll-triggered count animations, interactive FAQ, and partner showcase",
+      "Dynamic Next.js code-splitting, automated sitemap/robots generation, and structured JSON-LD metadata for darulhifdh.com"
     ]
   },
   {
@@ -84,7 +106,8 @@ export const projectsData: Project[] = [
     category: "fullstack",
     tags: ["React", "TypeScript", "Node.js", "Firebase Hosting", "Commerce", "Tailwind CSS"],
     featured: true,
-    image: "https://images.unsplash.com/photo-1513694203232-719a280e022f?q=80&w=1000&auto=format&fit=crop",
+    image: "/images/projects/mob-cover.jpg",
+    logo: "/images/projects/mob-icon.png",
     liveUrl: "https://mob-eki-ventures.web.app/",
     githubUrl: "https://github.com/L4yi/mob-eki-e-store",
     metrics: "mob-eki-ventures.web.app • Live Commercial Store",
@@ -104,7 +127,8 @@ export const projectsData: Project[] = [
     category: "fullstack",
     tags: ["React 18", "Node.js", "Express.js", "MongoDB Atlas", "Tailwind CSS", "JWT & RBAC", "Firebase Hosting"],
     featured: true,
-    image: "https://images.unsplash.com/photo-1580582932707-520aed937b7b?q=80&w=1000&auto=format&fit=crop",
+    image: "/images/projects/newstate-hero.jpg",
+    logo: "/images/projects/newstate-logo.png",
     liveUrl: "https://newstatehighschool.web.app",
     githubUrl: "https://github.com/L4yi/new-state",
     metrics: "newstatehighschool.web.app • 4 Role Portals • Live Portal",
