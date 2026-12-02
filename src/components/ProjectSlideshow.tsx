@@ -1,6 +1,6 @@
 import React, { useState, useEffect, useRef } from 'react';
 import { ChevronLeft, ChevronRight, ExternalLink, ArrowRight, Download } from 'lucide-react';
-import { useNavigate } from 'react-router-dom';
+import { Link, useNavigate } from 'react-router-dom';
 import { Project } from '../types';
 
 interface ProjectSlideshowProps {
@@ -170,13 +170,13 @@ export const ProjectSlideshow: React.FC<ProjectSlideshowProps> = ({ projects, on
 
             {/* Action Buttons */}
             <div className="flex flex-wrap items-center gap-2 sm:gap-3 pt-2">
-              <button
-                onClick={() => navigate(`/projects/${active.id}`)}
-                className="bg-black dark:bg-white text-white dark:text-black hover:bg-[#1f1f1f] dark:hover:bg-zinc-200 flex items-center justify-center rounded-[12px] sm:rounded-[14px] px-4 sm:px-5 py-2.5 sm:py-3 text-[13px] sm:text-[14px] font-medium transition-all duration-300 group shadow-sm flex-1 sm:flex-initial"
+              <Link
+                to={`/projects/${active.id}`}
+                className="bg-black dark:bg-white text-white dark:text-black hover:bg-[#1f1f1f] dark:hover:bg-zinc-200 flex items-center justify-center rounded-[12px] sm:rounded-[14px] px-4 sm:px-5 py-2.5 sm:py-3 text-[13px] sm:text-[14px] font-medium transition-all duration-300 group shadow-sm flex-1 sm:flex-initial no-underline"
               >
                 <span>View Details</span>
                 <ArrowRight className="ml-1.5 sm:ml-2 w-3.5 h-3.5 sm:w-4 sm:h-4 group-hover:translate-x-1 transition-transform" />
-              </button>
+              </Link>
 
               {/* InStock Offline Download Trigger */}
               {isInStock && onOpenInStockModal ? (

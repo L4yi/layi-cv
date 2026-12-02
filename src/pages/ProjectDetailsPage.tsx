@@ -3,6 +3,7 @@ import { useParams, useNavigate, Link } from 'react-router-dom';
 import { ArrowLeft, ExternalLink, ChevronLeft, ChevronRight, CheckCircle2, Calendar, FolderGit2, Building2, Activity, Download } from 'lucide-react';
 import { projectsData } from '../data/portfolioData';
 import { InStockDownloadModal } from '../components/InStockDownloadModal';
+import { resolveSiteImage, SITE_URL, usePageSeo } from '../utils/seo';
 
 export const ProjectDetailsPage: React.FC = () => {
   const { id } = useParams<{ id: string }>();
@@ -11,6 +12,56 @@ export const ProjectDetailsPage: React.FC = () => {
 
   const currentIndex = projectsData.findIndex((p) => p.id === id);
   const project = projectsData[currentIndex];
+
+  usePageSeo(
+    project
+      ? {
+          title: `${project.title} — Layi (Oladejo Muhaz Olayiwola)`,
+          description: (project.tagline || project.description).slice(0, 160),
+          canonicalPath: `/projects/${project.id}`,
+          image: project.image,
+          imageAlt: project.title,
+          type: 'article',
+          keywords: [project.title, ...project.tags, 'Layi', 'Oladejo Muhaz Olayiwola', 'layiwola.cv'].join(', '),
+          jsonLd: {
+            '@context': 'https://schema.org',
+            '@graph': [
+              {
+                '@type': 'SoftwareApplication',
+                '@id': `${SITE_URL}/projects/${project.id}#project`,
+                name: project.title,
+                description: project.longDescription || project.description,
+                applicationCategory: project.category === 'mobile' ? 'MobileApplication' : 'WebApplication',
+                operatingSystem: project.category === 'mobile' ? 'Android' : 'Web Browser',
+                url: project.liveUrl || `${SITE_URL}/projects/${project.id}`,
+                sameAs: [project.liveUrl, project.githubUrl].filter(Boolean),
+                image: resolveSiteImage(project.image),
+                keywords: project.tags.join(', '),
+                author: {
+                  '@type': 'Person',
+                  '@id': `${SITE_URL}/#person`,
+                  name: 'Oladejo Muhaz Olayiwola',
+                  alternateName: ['Layi', 'L4yi'],
+                  url: `${SITE_URL}/`
+                }
+              },
+              {
+                '@type': 'BreadcrumbList',
+                itemListElement: [
+                  { '@type': 'ListItem', position: 1, name: 'Home', item: `${SITE_URL}/` },
+                  { '@type': 'ListItem', position: 2, name: project.title, item: `${SITE_URL}/projects/${project.id}` }
+                ]
+              }
+            ]
+          }
+        }
+      : {
+          title: 'Project Not Found — Layi (layiwola.cv)',
+          description: 'The requested portfolio project could not be found.',
+          canonicalPath: id ? `/projects/${id}` : '/',
+          robots: 'noindex, nofollow'
+        }
+  );
 
   useEffect(() => {
     window.scrollTo({ top: 0, behavior: 'instant' as ScrollBehavior });

@@ -1,6 +1,6 @@
 import React, { useState } from 'react';
 import { ChevronRight, ExternalLink, Download } from 'lucide-react';
-import { useNavigate } from 'react-router-dom';
+import { Link, useNavigate } from 'react-router-dom';
 import { projectsData } from '../data/portfolioData';
 import { Project } from '../types';
 import { TechStackMarquee } from './TechStackMarquee';
@@ -84,6 +84,7 @@ export const Projects: React.FC = () => {
                     <img
                       alt={project.title}
                       loading="lazy"
+                      decoding="async"
                       width="800"
                       height="600"
                       className="w-full h-full object-cover transition-transform duration-1000 group-hover:scale-110"
@@ -128,17 +129,18 @@ export const Projects: React.FC = () => {
                     {project.description}
                   </p>
 
-                  {/* View Details Button with Robinson's exact hover transition */}
+                  {/* View Details Link (crawlable anchor for SEO) */}
                   <div className="flex items-center justify-between mt-3">
-                    <button
-                      onClick={() => handleCardClick(project)}
+                    <Link
+                      to={`/projects/${project.id}`}
+                      onClick={(e) => e.stopPropagation()}
                       className="bg-[#f2f2f2] dark:bg-white/10 hover:bg-[#e5e5e5] dark:hover:bg-white/15 flex items-center rounded-[12px] sm:rounded-[14px] px-3.5 sm:px-[20px] py-2 sm:py-[12px] text-[13.5px] sm:text-[15px] font-normal text-black dark:text-white text-start no-underline transition-all duration-300"
                     >
                       <span className="flex items-center font-medium transition-all duration-300">
                         View Details
                       </span>
                       <ChevronRight className="ml-1 sm:ml-1.5 w-3.5 sm:w-4 h-3.5 sm:h-4 group-hover:translate-x-1 transition-transform text-black dark:text-white shrink-0" />
-                    </button>
+                    </Link>
 
                     {isInStock ? (
                       <button

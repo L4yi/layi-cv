@@ -1,0 +1,154 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<urlset xmlns="http://www.sitemaps.org/schemas/sitemap/0.9"
+        xmlns:image="http://www.google.com/schemas/sitemap-image/1.1">
+  <url>
+    <loc>https://layiwola.cv/</loc>
+    <lastmod>2026-12-02</lastmod>
+    <changefreq>weekly</changefreq>
+    <priority>1.0</priority>
+    <image:image>
+      <image:loc>https://layiwola.cv/og-image.png</image:loc>
+      <image:title>Layi (Oladejo Muhaz Olayiwola) — Frontend Engineer &amp; Product Designer</image:title>
+    </image:image>
+  </url>
+  <url>
+    <loc>https://layiwola.cv/projects/pulse-savings</loc>
+    <lastmod>2026-12-02</lastmod>
+    <changefreq>monthly</changefreq>
+    <priority>0.9</priority>
+    <image:image>
+      <image:loc>https://layiwola.cv/images/projects/pulse-hero.jpg</image:loc>
+      <image:title>Pulse — Collaborative Savings &amp; Wallet</image:title>
+    </image:image>
+  </url>
+  <url>
+    <loc>https://layiwola.cv/projects/darul-hifdh</loc>
+    <lastmod>2026-12-02</lastmod>
+    <changefreq>monthly</changefreq>
+    <priority>0.9</priority>
+    <image:image>
+      <image:loc>https://layiwola.cv/images/projects/darulfid-hero.jpg</image:loc>
+      <image:title>Darul Hifdh International Institute</image:title>
+    </image:image>
+  </url>
+  <url>
+    <loc>https://layiwola.cv/projects/klave-marketplace</loc>
+    <lastmod>2026-12-02</lastmod>
+    <changefreq>monthly</changefreq>
+    <priority>0.9</priority>
+    <image:image>
+      <image:loc>https://images.unsplash.com/photo-1598488035139-bdbb2231ce04?q=80&amp;w=1000&amp;auto=format&amp;fit=crop</image:loc>
+      <image:title>KLAVE — 100% Human-Made Beat Marketplace</image:title>
+    </image:image>
+  </url>
+  <url>
+    <loc>https://layiwola.cv/projects/mob-eki-ventures</loc>
+    <lastmod>2026-12-02</lastmod>
+    <changefreq>monthly</changefreq>
+    <priority>0.9</priority>
+    <image:image>
+      <image:loc>https://layiwola.cv/images/projects/mob-cover.jpg</image:loc>
+      <image:title>MOB Eki Ventures — Luxury Hardware &amp; Storefront</image:title>
+    </image:image>
+  </url>
+  <url>
+    <loc>https://layiwola.cv/projects/new-state-portal</loc>
+    <lastmod>2026-12-02</lastmod>
+    <changefreq>monthly</changefreq>
+    <priority>0.9</priority>
+    <image:image>
+      <image:loc>https://layiwola.cv/images/projects/newstate-hero.jpg</image:loc>
+      <image:title>New State High School Web Portal</image:title>
+    </image:image>
+  </url>
+  <url>
+    <loc>https://layiwola.cv/projects/tradeflow-erp</loc>
+    <lastmod>2026-12-02</lastmod>
+    <changefreq>monthly</changefreq>
+    <priority>0.9</priority>
+    <image:image>
+      <image:loc>https://images.unsplash.com/photo-1460925895917-afdab827c52f?q=80&amp;w=1000&amp;auto=format&amp;fit=crop</image:loc>
+      <image:title>TradeFlow — Enterprise Commerce &amp; Inventory ERP</image:title>
+    </image:image>
+  </url>
+  <url>
+    <loc>https://layiwola.cv/projects/instock-mobile</loc>
+    <lastmod>2026-12-02</lastmod>
+    <changefreq>monthly</changefreq>
+    <priority>0.9</priority>
+    <image:image>
+      <image:loc>https://images.unsplash.com/photo-1586528116311-ad8dd3c8310d?q=80&amp;w=1000&amp;auto=format&amp;fit=crop</image:loc>
+      <image:title>InStock Mobile &amp; Inventrion Engine</image:title>
+    </image:image>
+  </url>
+  <url>
+    <loc>https://layiwola.cv/projects/nova-research</loc>
+    <lastmod>2026-12-02</lastmod>
+    <changefreq>monthly</changefreq>
+    <priority>0.8</priority>
+    <image:image>
+      <image:loc>https://images.unsplash.com/photo-1456513080510-7bf3a84b82f8?q=80&amp;w=1000&amp;auto=format&amp;fit=crop</image:loc>
+      <image:title>Nova Research AI — Literature Platform</image:title>
+    </image:image>
+  </url>
+  <url>
+    <loc>https://layiwola.cv/projects/belarjayuk-portal</loc>
+    <lastmod>2026-12-02</lastmod>
+    <changefreq>monthly</changefreq>
+    <priority>0.8</priority>
+    <image:image>
+      <image:loc>https://images.unsplash.com/photo-1555949963-ff9fe0c870eb?q=80&amp;w=1000&amp;auto=format&amp;fit=crop</image:loc>
+      <image:title>Belarjayuk — Secure Client Authentication Portal</image:title>
+    </image:image>
+  </url>
+  <url>
+    <loc>https://layiwola.cv/projects/mine-invest</loc>
+    <lastmod>2026-12-02</lastmod>
+    <changefreq>monthly</changefreq>
+    <priority>0.8</priority>
+    <image:image>
+      <image:loc>https://images.unsplash.com/photo-1611974789855-9c2a0a7236a3?q=80&amp;w=1000&amp;auto=format&amp;fit=crop</image:loc>
+      <image:title>MineInvest — Capital &amp; Portfolio Platform</image:title>
+    </image:image>
+  </url>
+  <url>
+    <loc>https://layiwola.cv/projects/e-commerce-site</loc>
+    <lastmod>2026-12-02</lastmod>
+    <changefreq>monthly</changefreq>
+    <priority>0.8</priority>
+    <image:image>
+      <image:loc>https://images.unsplash.com/photo-1472851294608-062f824d29cc?q=80&amp;w=1000&amp;auto=format&amp;fit=crop</image:loc>
+      <image:title>Modern E-Commerce Storefront</image:title>
+    </image:image>
+  </url>
+  <url>
+    <loc>https://layiwola.cv/projects/harvestlink</loc>
+    <lastmod>2026-12-02</lastmod>
+    <changefreq>monthly</changefreq>
+    <priority>0.8</priority>
+    <image:image>
+      <image:loc>https://images.unsplash.com/photo-1500937386664-56d1dfef3854?q=80&amp;w=1000&amp;auto=format&amp;fit=crop</image:loc>
+      <image:title>HarvestLink — Agricultural Commodity &amp; Logistics Platform</image:title>
+    </image:image>
+  </url>
+  <url>
+    <loc>https://layiwola.cv/projects/clinic-booking-api</loc>
+    <lastmod>2026-12-02</lastmod>
+    <changefreq>monthly</changefreq>
+    <priority>0.8</priority>
+    <image:image>
+      <image:loc>https://images.unsplash.com/photo-1576091160399-112ba8d25d1d?q=80&amp;w=1000&amp;auto=format&amp;fit=crop</image:loc>
+      <image:title>Clinic Booking API &amp; Patient Portal</image:title>
+    </image:image>
+  </url>
+  <url>
+    <loc>https://layiwola.cv/projects/quickdrop</loc>
+    <lastmod>2026-12-02</lastmod>
+    <changefreq>monthly</changefreq>
+    <priority>0.8</priority>
+    <image:image>
+      <image:loc>https://images.unsplash.com/photo-1518770660439-4636190af475?q=80&amp;w=1000&amp;auto=format&amp;fit=crop</image:loc>
+      <image:title>QuickDrop — Cross-Device P2P File &amp; Text Bridge</image:title>
+    </image:image>
+  </url>
+</urlset>

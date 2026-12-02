@@ -63,7 +63,7 @@ function generateResume() {
   doc.setFontSize(8.5);
   doc.setTextColor(...bodyText);
 
-  const contactText = 'muhazoladejo48@gmail.com   |   Lagos, Nigeria (Open to Remote)   |   +234 810 872 5967   |   github.com/L4yi   |   layi-portfolio.web.app';
+  const contactText = 'muhazoladejo48@gmail.com   |   Lagos, Nigeria (Open to Remote)   |   +234 810 872 5967   |   github.com/L4yi   |   layiwola.cv';
   doc.text(contactText, pageWidth / 2, y, { align: 'center' });
   y += 8;
 

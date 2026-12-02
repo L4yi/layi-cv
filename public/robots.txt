@@ -1,0 +1,6 @@
+# robots.txt for https://layiwola.cv
+User-agent: *
+Allow: /
+
+Sitemap: https://layiwola.cv/sitemap.xml
+Host: https://layiwola.cv

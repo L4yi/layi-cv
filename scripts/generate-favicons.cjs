@@ -164,9 +164,13 @@ function renderLAIcon(size) {
 const png32 = renderLAIcon(32);
 const png64 = renderLAIcon(64);
 const png180 = renderLAIcon(180);
+const png192 = renderLAIcon(192);
+const png512 = renderLAIcon(512);
 
 fs.writeFileSync(path.resolve('public', 'favicon-32x32.png'), png32);
 fs.writeFileSync(path.resolve('public', 'favicon.ico'), png32);
 fs.writeFileSync(path.resolve('public', 'apple-touch-icon.png'), png180);
+fs.writeFileSync(path.resolve('public', 'icon-192.png'), png192);
+fs.writeFileSync(path.resolve('public', 'icon-512.png'), png512);
 
-console.log('Generated favicon-32x32.png, favicon.ico, and apple-touch-icon.png');
+console.log('Generated favicon-32x32.png, favicon.ico, apple-touch-icon.png, icon-192.png, and icon-512.png');

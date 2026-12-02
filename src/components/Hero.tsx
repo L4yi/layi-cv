@@ -64,6 +64,7 @@ export const Hero: React.FC<HeroProps> = () => {
             <span className="inline-block mr-[0.25em] animate-blur-up" style={{ animationDelay: '0.4s' }}>
               Layi.
             </span>
+            <span className="sr-only"> Oladejo Muhaz Olayiwola — Frontend Engineer &amp; Product Designer</span>
           </h1>
 
           {/* Dynamic Animated Role Rotator */}
