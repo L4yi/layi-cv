@@ -253,6 +253,13 @@ function generatePrerenderedProjectHtml(projects) {
     );
     html = replaceOrInsertTag(
       html,
+      /<meta\s+property="og:image:secure_url"\s+content="[^"]*"\s*\/?>/i,
+      `<meta property="og:image:secure_url" content="${escapeHtmlAttr(ogImage)}" />`
+    );
+    html = html
+      .replace(/\s*<meta\s+property="og:image:(type|width|height)"\s+content="[^"]*"\s*\/?>/gi, '');
+    html = replaceOrInsertTag(
+      html,
       /<meta\s+property="og:image:alt"\s+content="[^"]*"\s*\/?>/i,
       `<meta property="og:image:alt" content="${escapeHtmlAttr(project.title)}" />`
     );

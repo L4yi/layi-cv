@@ -77,6 +77,15 @@ export function usePageSeo({
     upsertMeta('property', 'og:image', resolvedImage);
     upsertMeta('property', 'og:image:secure_url', resolvedImage);
     upsertMeta('property', 'og:image:alt', imageAlt);
+    if (resolvedImage === DEFAULT_OG_IMAGE) {
+      upsertMeta('property', 'og:image:type', 'image/png');
+      upsertMeta('property', 'og:image:width', '1200');
+      upsertMeta('property', 'og:image:height', '630');
+    } else {
+      document.head
+        .querySelectorAll('meta[property="og:image:type"], meta[property="og:image:width"], meta[property="og:image:height"]')
+        .forEach((node) => node.remove());
+    }
 
     upsertMeta('name', 'twitter:url', canonicalUrl);
     upsertMeta('name', 'twitter:title', title);
