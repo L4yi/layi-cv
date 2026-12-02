@@ -38,7 +38,7 @@ export const Services: React.FC = () => {
           </h2>
           
           <p className="text-[15px] sm:text-[18px] text-[#a4a2a2] text-center w-full mb-[30px] sm:mb-[40px]">
-            Let's turn your vision into something amazing.
+            Looking to hire a software developer or frontend engineer in Lagos, Nigeria or remotely? Let&apos;s build something remarkable.
           </p>
 
           {/* 2-Column Capability Grid */}
@@ -64,7 +64,7 @@ export const Services: React.FC = () => {
           {/* Quick Discussion Link */}
           <div className="mt-8 pt-6 border-t border-white/10 flex flex-col sm:flex-row items-center justify-between gap-4">
             <span className="text-xs font-mono text-[#a4a2a2]">
-              Open for full-time engineering roles, remote contracts & startup builds.
+              Available to hire for software developer roles in Nigeria, Lagos hybrid teams &amp; remote builds.
             </span>
             <a
               href="#contact"

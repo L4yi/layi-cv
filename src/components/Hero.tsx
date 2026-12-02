@@ -84,7 +84,7 @@ export const Hero: React.FC<HeroProps> = () => {
             className="text-[15px] sm:text-[16px] text-[#5a5a5a] dark:text-zinc-400 text-start mt-[16px] sm:mt-[20px] no-underline normal-case animate-blur-up leading-[1.6em] max-w-[600px]" 
             style={{ animationDelay: '0.8s' }}
           >
-            Software developer, frontend engineer &amp; product designer in Lagos, Nigeria (Open to Remote).<br />
+            Software developer, frontend engineer &amp; product designer in Lagos, Nigeria &mdash; available to hire locally or remotely.<br />
             Crafting resilient web &amp; mobile products with React, TypeScript, Next.js, and Node.js.
           </p>
 

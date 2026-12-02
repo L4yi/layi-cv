@@ -75,7 +75,7 @@ export const Contact: React.FC = () => {
 
           {/* Subtitle */}
           <p className="text-[15px] sm:text-[16px] font-normal tracking-[.01em] leading-[1.6em] text-[#5a5a5a] dark:text-zinc-400 mb-[22px] sm:mb-[28px] max-w-[600px]">
-            I'm always interested in exploring new opportunities, collaborating, or exchanging ideas with like-minded individuals. Feel free to send a message or email me directly at{' '}
+            Looking to hire a software developer in Nigeria, collaborate with developers in Lagos, or bring on a remote frontend engineer? Send a message below or email me directly at{' '}
             <span 
               onClick={handleCopyEmail}
               className="text-black dark:text-white font-medium underline cursor-pointer hover:text-zinc-600 dark:hover:text-zinc-300 transition-colors inline-flex items-center gap-1 break-all"

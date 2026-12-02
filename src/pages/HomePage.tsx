@@ -12,12 +12,14 @@ import { SITE_URL, usePageSeo } from '../utils/seo';
 
 export const HomePage: React.FC = () => {
   usePageSeo({
-    title: 'Layi (Oladejo Muhaz Olayiwola) — Software Developer & Frontend Engineer',
+    title: 'Layi (Oladejo Muhaz Olayiwola) — Hire a Software Developer & Frontend Engineer in Lagos, Nigeria',
     description:
-      'Oladejo Muhaz Olayiwola (Layi) — Lagos-based Software Developer, Frontend Engineer & Product Designer building React, TypeScript, Next.js, Node.js, Flutter & React Native apps.',
+      'Looking to hire a software developer or frontend engineer in Lagos, Nigeria? Oladejo Muhaz Olayiwola (Layi) builds React, TypeScript, Next.js, Node.js, Flutter & React Native apps.',
     canonicalPath: '/',
     image: '/og-image.png',
-    imageAlt: 'Layi (Oladejo Muhaz Olayiwola) — Software Developer & Frontend Engineer',
+    imageAlt: 'Layi (Oladejo Muhaz Olayiwola) — Software Developer & Frontend Engineer in Lagos, Nigeria',
+    keywords:
+      'hire a software developer, hire a software developer in Nigeria, software developers in Nigeria, developers in Lagos, frontend engineer in Lagos, Oladejo Muhaz Olayiwola, Layi, L4yi, React developer Nigeria, Next.js developer Lagos, layiwola.cv',
     type: 'website',
     jsonLd: {
       '@context': 'https://schema.org',

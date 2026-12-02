@@ -459,7 +459,12 @@ export const faqData: FaqItem[] = [
   {
     question: "Who is Layi (Oladejo Muhaz Olayiwola)?",
     answer:
-      "Layi (Oladejo Muhaz Olayiwola) is a Lagos-based software developer, frontend engineer, and product designer with 3+ years of experience building production web apps, fintech platforms, enterprise portals, e-commerce storefronts, and cross-platform mobile software."
+      "Layi (Oladejo Muhaz Olayiwola) is one of the full-stack software developers and frontend engineers in Lagos, Nigeria, with 3+ years of experience building production web apps, fintech platforms, enterprise portals, e-commerce storefronts, and cross-platform mobile software."
+  },
+  {
+    question: "How can companies hire a software developer or frontend engineer in Lagos, Nigeria like Layi?",
+    answer:
+      "Teams and founders looking to hire a software developer in Nigeria or collaborate with developers in Lagos can reach out via the contact section or email muhazoladejo48@gmail.com. I work on full-time remote roles, Lagos on-site/hybrid engineering teams, and end-to-end startup product builds."
   },
   {
     question: "What technologies and stack do you build with?",
@@ -472,8 +477,8 @@ export const faqData: FaqItem[] = [
       "Recent production work includes Pulse (a collaborative Ajo/Esusu savings & NGN wallet platform on Vercel and PostgreSQL), Darul Hifdh International Institute (a bilingual English & Arabic RTL Next.js 15 platform), KLAVE Beat Marketplace, New State High School's portal for 1,000+ students, MOB Eki Ventures' storefront, and InStock Mobile."
   },
   {
-    question: "Are you available for remote or full-time software developer and frontend engineer roles?",
+    question: "Are you available for remote or full-time software developer roles?",
     answer:
-      "Yes. I am based in Lagos, Nigeria (WAT / UTC+1) and available for remote global engineering roles, on-site/hybrid opportunities in Lagos, and contract product builds across frontend, full-stack web, and mobile development."
+      "Yes. Based in Lagos, Nigeria (WAT / UTC+1), I am available to hire for remote global engineering roles, on-site or hybrid opportunities in Lagos, and contract product builds across frontend, full-stack web, and mobile development."
   }
 ];
