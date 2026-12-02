@@ -5,18 +5,19 @@ import { About } from '../components/About';
 import { Projects } from '../components/Projects';
 import { Experience } from '../components/Experience';
 import { Services } from '../components/Services';
+import { Faq } from '../components/Faq';
 import { Contact } from '../components/Contact';
-import { projectsData } from '../data/portfolioData';
+import { faqData, projectsData } from '../data/portfolioData';
 import { SITE_URL, usePageSeo } from '../utils/seo';
 
 export const HomePage: React.FC = () => {
   usePageSeo({
-    title: 'Layi (Oladejo Muhaz Olayiwola) — Frontend Engineer & Product Designer',
+    title: 'Layi (Oladejo Muhaz Olayiwola) — Software Developer & Frontend Engineer',
     description:
-      'Portfolio of Oladejo Muhaz Olayiwola (Layi). Frontend Engineer & Product Designer building resilient React, TypeScript, Next.js, Node.js, Flutter & React Native products.',
+      'Oladejo Muhaz Olayiwola (Layi) — Lagos-based Software Developer, Frontend Engineer & Product Designer building React, TypeScript, Next.js, Node.js, Flutter & React Native apps.',
     canonicalPath: '/',
     image: '/og-image.png',
-    imageAlt: 'Layi (Oladejo Muhaz Olayiwola) — Frontend Engineer & Product Designer',
+    imageAlt: 'Layi (Oladejo Muhaz Olayiwola) — Software Developer & Frontend Engineer',
     type: 'website',
     jsonLd: {
       '@context': 'https://schema.org',
@@ -26,7 +27,7 @@ export const HomePage: React.FC = () => {
           '@id': `${SITE_URL}/#website`,
           url: `${SITE_URL}/`,
           name: 'Layi — Oladejo Muhaz Olayiwola',
-          description: 'Portfolio of Oladejo Muhaz Olayiwola (Layi), Frontend Engineer and Product Designer.',
+          description: 'Portfolio of Oladejo Muhaz Olayiwola (Layi), Software Developer, Frontend Engineer & Product Designer.',
           inLanguage: 'en-US',
           publisher: { '@id': `${SITE_URL}/#person` }
         },
@@ -34,7 +35,7 @@ export const HomePage: React.FC = () => {
           '@type': 'ProfilePage',
           '@id': `${SITE_URL}/#profilepage`,
           url: `${SITE_URL}/`,
-          name: 'Layi (Oladejo Muhaz Olayiwola) — Frontend Engineer & Product Designer',
+          name: 'Layi (Oladejo Muhaz Olayiwola) — Software Developer & Frontend Engineer',
           mainEntity: { '@id': `${SITE_URL}/#person` }
         },
         {
@@ -45,7 +46,7 @@ export const HomePage: React.FC = () => {
           url: `${SITE_URL}/`,
           image: `${SITE_URL}/images/layi-mirror.jpg`,
           email: 'mailto:muhazoladejo48@gmail.com',
-          jobTitle: 'Frontend Engineer & Product Designer',
+          jobTitle: 'Software Developer, Frontend Engineer & Product Designer',
           address: {
             '@type': 'PostalAddress',
             addressLocality: 'Lagos',
@@ -62,6 +63,18 @@ export const HomePage: React.FC = () => {
             position: index + 1,
             url: `${SITE_URL}/projects/${project.id}`,
             name: project.title
+          }))
+        },
+        {
+          '@type': 'FAQPage',
+          '@id': `${SITE_URL}/#faq`,
+          mainEntity: faqData.map((item) => ({
+            '@type': 'Question',
+            name: item.question,
+            acceptedAnswer: {
+              '@type': 'Answer',
+              text: item.answer
+            }
           }))
         }
       ]
@@ -88,7 +101,10 @@ export const HomePage: React.FC = () => {
       {/* 6. Capabilities Black Card */}
       <Services />
 
-      {/* 7. Get in Touch Contact Form */}
+      {/* 7. FAQ Section for Search & Visitor Clarity */}
+      <Faq />
+
+      {/* 8. Get in Touch Contact Form */}
       <Contact />
     </main>
   );

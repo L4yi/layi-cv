@@ -2,24 +2,25 @@ import { Profile, Project, SkillCategory, ExperienceItem, EducationItem } from '
 
 export const profileData: Profile = {
   name: "Layi",
-  role: "Frontend Engineer & Product Designer",
+  role: "Software Developer, Frontend Engineer & Product Designer",
   titles: [
     "Frontend Engineer",
+    "Software Developer",
     "Product Designer",
     "React & TypeScript Architect",
     "Software Engineering @ NIIT",
     "Founder of Holdr (In Progress)",
     "Systems Builder"
   ],
-  headline: "Building products people rely on, and crafting exceptional digital experiences with clean code.",
-  bio: "Creative and technically skilled frontend engineer with hands-on experience building production web applications, enterprise portals, and commercial e-commerce storefronts.",
-  detailedBio: "I build clean, responsive, resilient digital products with React, TypeScript, and modern backend architectures. Founder of Holdr (currently in active development), where I lead product design and frontend engineering. From automated school broadsheet computation engines for secondary education to high-conversion commercial storefronts and enterprise ERP dashboards, I focus on intuitive user experiences backed by robust, scalable code.",
+  headline: "Software developer and frontend engineer building products people rely on with clean code and thoughtful design.",
+  bio: "Lagos-based software developer, frontend engineer, and product designer building production web applications, fintech platforms, enterprise portals, and commercial e-commerce storefronts.",
+  detailedBio: "I am Oladejo Muhaz Olayiwola (Layi), a software developer and frontend engineer building clean, responsive, resilient digital products with React, TypeScript, Next.js, Node.js, and modern mobile architectures. Founder of Holdr (in active development), where I lead product design and frontend engineering. From collaborative savings platforms (Pulse) and bilingual institutes (Darul Hifdh) to automated school broadsheet engines and commercial storefronts, I unite intuitive UI with scalable systems.",
   location: "Lagos, Nigeria / Remote",
   email: "muhazoladejo48@gmail.com",
   phone: "+234 810 872 5967",
   status: {
     available: true,
-    text: "Available for Frontend & Product Engineering Roles"
+    text: "Available for Software Developer, Frontend & Product Engineering Roles"
   },
   socials: {
     github: "https://github.com/L4yi",
@@ -446,5 +447,33 @@ export const educationData: EducationItem[] = [
     location: "Nigeria",
     period: "Completed",
     details: "Combined rigorous science curriculum with self-directed software development, UI/UX architecture, and modern full-stack web engineering."
+  }
+];
+
+export interface FaqItem {
+  question: string;
+  answer: string;
+}
+
+export const faqData: FaqItem[] = [
+  {
+    question: "Who is Layi (Oladejo Muhaz Olayiwola)?",
+    answer:
+      "Layi (Oladejo Muhaz Olayiwola) is a Lagos-based software developer, frontend engineer, and product designer with 3+ years of experience building production web apps, fintech platforms, enterprise portals, e-commerce storefronts, and cross-platform mobile software."
+  },
+  {
+    question: "What technologies and stack do you build with?",
+    answer:
+      "My core frontend stack centers on React 18/19, TypeScript, Next.js 15, JavaScript, and Tailwind CSS. On the backend and mobile side, I work with Node.js, Express.js, PHP, Python (FastAPI), PostgreSQL, MongoDB Atlas, Firebase, Socket.io, Flutter, React Native, and Capacitor, alongside Figma for UI/UX design systems."
+  },
+  {
+    question: "What production projects have you engineered recently?",
+    answer:
+      "Recent production work includes Pulse (a collaborative Ajo/Esusu savings & NGN wallet platform on Vercel and PostgreSQL), Darul Hifdh International Institute (a bilingual English & Arabic RTL Next.js 15 platform), KLAVE Beat Marketplace, New State High School's portal for 1,000+ students, MOB Eki Ventures' storefront, and InStock Mobile."
+  },
+  {
+    question: "Are you available for remote or full-time software developer and frontend engineer roles?",
+    answer:
+      "Yes. I am based in Lagos, Nigeria (WAT / UTC+1) and available for remote global engineering roles, on-site/hybrid opportunities in Lagos, and contract product builds across frontend, full-stack web, and mobile development."
   }
 ];

@@ -8,6 +8,7 @@ interface HeroProps {
 export const Hero: React.FC<HeroProps> = () => {
   const titles = profileData.titles || [
     "Frontend Engineer",
+    "Software Developer",
     "Product Designer",
     "React & TypeScript Architect",
     "Founder of Holdr (In Progress)",
@@ -64,7 +65,6 @@ export const Hero: React.FC<HeroProps> = () => {
             <span className="inline-block mr-[0.25em] animate-blur-up" style={{ animationDelay: '0.4s' }}>
               Layi.
             </span>
-            <span className="sr-only"> Oladejo Muhaz Olayiwola — Frontend Engineer &amp; Product Designer</span>
           </h1>
 
           {/* Dynamic Animated Role Rotator */}
@@ -81,11 +81,11 @@ export const Hero: React.FC<HeroProps> = () => {
 
           {/* Subtitle & Mission Statement */}
           <p 
-            className="text-[15px] sm:text-[16px] text-[#5a5a5a] dark:text-zinc-400 text-start mt-[16px] sm:mt-[20px] no-underline normal-case animate-blur-up leading-[1.6em]" 
+            className="text-[15px] sm:text-[16px] text-[#5a5a5a] dark:text-zinc-400 text-start mt-[16px] sm:mt-[20px] no-underline normal-case animate-blur-up leading-[1.6em] max-w-[600px]" 
             style={{ animationDelay: '0.8s' }}
           >
-            Creating innovative solutions and captivating designs.<br />
-            Founder by day, visionary creator by night.
+            Software developer, frontend engineer &amp; product designer in Lagos, Nigeria (Open to Remote).<br />
+            Crafting resilient web &amp; mobile products with React, TypeScript, Next.js, and Node.js.
           </p>
 
           {/* Subtle Role Indicator Dots */}

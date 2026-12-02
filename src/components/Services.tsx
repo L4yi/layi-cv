@@ -4,13 +4,13 @@ import { Layers, Smartphone, Palette, ShieldCheck } from 'lucide-react';
 export const Services: React.FC = () => {
   const capabilities = [
     {
-      title: "Frontend & Full-Stack Web Development",
-      desc: "Building fast, accessible, responsive web products with React, TypeScript, Next.js, and Node.js. Sub-second performance and clean architecture.",
+      title: "Frontend Engineering & Full-Stack Web Development",
+      desc: "Software development with React, TypeScript, Next.js, Node.js, PHP, and Python (FastAPI). Sub-second performance, clean state architecture, and scalable APIs.",
       icon: Layers
     },
     {
-      title: "Mobile & Capacitor Android Systems",
-      desc: "Cross-platform mobile apps with native hardware bridges, offline-first local data syncing, and touch-optimized handheld interfaces.",
+      title: "Cross-Platform Mobile App Development",
+      desc: "Mobile software built with Flutter, React Native, and Capacitor Android bridges—featuring offline-first local syncing and touch-optimized interfaces.",
       icon: Smartphone
     },
     {

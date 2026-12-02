@@ -131,7 +131,7 @@ export const About: React.FC = () => {
         <div className="flex flex-col gap-5 sm:gap-6 w-full">
           
           <p className="text-[15px] sm:text-[16px] font-normal tracking-[.01em] leading-[1.6em] text-[#5a5a5a] dark:text-zinc-300">
-            I'm <strong className="font-semibold text-black dark:text-white">{profileData.name}</strong>, a Nigerian frontend engineer, product designer, and software builder based in Lagos. Across the developer community and on X, I build and share as <a href="https://x.com/L4yiAgain" target="_blank" rel="noopener noreferrer" className="font-mono font-medium text-black dark:text-white underline decoration-zinc-400 hover:decoration-black dark:hover:decoration-white transition-colors">@L4yi</a>.
+            I'm <strong className="font-semibold text-black dark:text-white">Oladejo Muhaz Olayiwola ({profileData.name})</strong>, a Nigerian software developer, frontend engineer, and product designer based in Lagos. Across the developer community and on X, I build and share as <a href="https://x.com/L4yiAgain" target="_blank" rel="noopener noreferrer" className="font-mono font-medium text-black dark:text-white underline decoration-zinc-400 hover:decoration-black dark:hover:decoration-white transition-colors">@L4yi</a>.
           </p>
 
           <p className="text-[15px] sm:text-[16px] font-normal tracking-[.01em] leading-[1.6em] text-[#5a5a5a] dark:text-zinc-400">
